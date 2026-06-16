@@ -1,0 +1,22 @@
+<body>
+       
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DiveLog</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <div id="navbar-container"></div>
+
+  <form id="diveForm">
+    <input type="date" id="date" required />
+    <input type="text" id="site" placeholder="Dive Site" required />
+    <input type="number" id="depth" placeholder="Depth (m)" required />
+    <input type="number" id="time" placeholder="Bottom Time (min)" required />
+    <input type="text" id="buddy" placeholder="Dive Buddy" />
+    <textarea id="notes" placeholder="Notes"></textarea>
+    <button type="submit">Save Dive</button>
+  </form>
+
+  <script src="js/navbar.jsx"></script>
+</body>

@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #071b2f;
+  color: white;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.card {
+  background: #123c63;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+}
+
+button {
+  background: #00a8ff;
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b3050;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.logo {
+  color: white;
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  background: #00a8ff;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.nav-links a.active {
+  background: #00a8ff;
+  color: white;
+  box-shadow: 0 0 12px rgba(0, 168, 255, 0.5);
+}
+
+.input {
+  @apply bg-slate-800 rounded-lg p-3 outline-none border border-slate-700 focus:border-cyan-500;
+}
